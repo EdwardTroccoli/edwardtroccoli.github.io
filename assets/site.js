@@ -43,15 +43,6 @@
   });
   document.querySelector('#print-cv')?.addEventListener('click', () => window.print());
 
-  const example = document.querySelector('#example');
-  const switches = document.querySelectorAll('.timing button');
-  switches.forEach((button,index) => button.addEventListener('click', () => {
-    switches.forEach(item => item.setAttribute('aria-pressed',String(item === button)));
-    example.classList.toggle('serial',index === 1);
-    example.querySelector('figcaption').textContent = index
-      ? 'Each arc joins a pair of ions. Pair B starts only after pair A finishes. Timing is illustrative.'
-      : 'Each arc joins a pair of ions. The bars show both pairs operating at the same time.';
-  }));
   function revealProject() {
     const project = document.getElementById(location.hash.slice(1));
     if (project?.matches('#research article')) project.querySelector('details').open = true;

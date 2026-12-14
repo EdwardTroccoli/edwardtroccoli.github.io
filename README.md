@@ -7,7 +7,7 @@ A static academic website for Edward Troccoli. Intended public address: https://
 - `index.html`: biography, research, publication, documents and contact details.
 - `cv.html`: CV and print-to-PDF view.
 - `assets/style.css`: colours, fonts, layout and print styling.
-- `assets/site.js`: themes, ion timing diagram, project links and publication citation.
+- `assets/site.js`: themes, project links and publication citation.
 - `assets/pdf-reader.js`: the embedded PDF reader.
 - `documents/`: thesis, research manuscript, reports and presentation.
 - `papers/`: published research paper.
@@ -30,7 +30,7 @@ The embedded reader uses Mozilla PDF.js, licensed under Apache 2.0. See `assets/
 
 ## Local files
 
-Opening index.html directly uses the browser's PDF viewer. To use the embedded reader, use the local server described above or GitHub Pages. The timing diagram illustrates two schedules. Its lengths are schematic.
+Opening index.html directly uses the browser's PDF viewer. To use the embedded reader, use the local server described above or GitHub Pages.
 
 Literata is served locally under the SIL Open Font License. See assets/fonts/OFL.txt.
 
