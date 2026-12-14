@@ -1,6 +1,5 @@
 <!doctype html>
-<html lang="en-AU">
-<head>
+<html lang="en-AU"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Edward Troccoli — physics graduate of the Australian National University. Research in trapped-ion quantum computing, numerical optimisation and computational astrophysics.">
@@ -8,20 +7,20 @@
   <title>Edward Troccoli</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/site.js" defer></script>
+  <script src="assets/site.js" defer=""></script>
   <script type="module" src="assets/pdf-reader.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header><a href="#about" aria-label="Edward Troccoli home"><svg xmlns="http://www.w3.org/2000/svg" width="46" height="40" viewBox="0 0 46 40" aria-hidden="true"><path fill="currentColor" d="M2 7H20V14H18L16 10H8V18H16V21H8V30H17L19 25H21V33H2V31H4V9H2ZM22 7H44V15H42L40 10H35V31H38V33H28V31H31V10H26L24 15H22Z"/></svg></a>
-<nav aria-label="Main"><a href="#research">Research</a><a href="#publications">Publication</a><a href="cv.html">CV</a></nav>
-<button class="theme-button" aria-label="Switch to dark theme"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg></button></header>
+<header><a href="#about" aria-label="Edward Troccoli home"><svg xmlns="http://www.w3.org/2000/svg" width="46" height="40" viewBox="0 0 46 40" aria-hidden="true"><path fill="currentColor" d="M2 7H20V14H18L16 10H8V18H16V21H8V30H17L19 25H21V33H2V31H4V9H2ZM22 7H44V15H42L40 10H35V31H38V33H28V31H31V10H26L24 15H22Z"></path></svg></a>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#publications">Publication</a><a href="cv.html">CV</a><!-- writing --><a href="blog/index.html">Blog</a><!-- /writing --></nav>
+<button class="theme-button" aria-label="Switch to dark theme"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"></path></svg></button></header>
 <main id="main">
 <section id="about">
 <div class="bio">
 <h1>Edward Troccoli</h1>
-<p>I’m a physics graduate based in Canberra. I write code to study how quantum computers work and how energy moves through turbulent gas.</p>
-<p>I completed my Bachelor of Philosophy (Honours) in Science at the <a href="https://www.anu.edu.au/">Australian National University</a> in October 2026. My projects have taken me from modelling trapped ions to simulating turbulent flows and testing lasers in the lab.</p>
+<p>Welcome to my homepage! I am highly interested in modelling complex systems with the aim of extracting as much physical insight as possible. This has led me to pursue various research interests from creating a model for laterally confined Kelvin-Helmholtz instabilities to my more recent work on impulsive gate designs for trapped-ion quantum processors. I subsequently completed my honours thesis on "Parallel Fast Gates for Trapped Ion Quantum Computing" as a result of my passion for taking my physical models and applying them to systems that can create real impact in the rapidly-developing quantum industry.</p>
+<p>I completed my Bachelor of Philosophy (Honours) in Science at the <a href="https://www.anu.edu.au/">Australian National University</a> in October 2026. </p>
 <div class="links"><a href="mailto:Edward.Troccoli@anu.edu.au">Edward.Troccoli@anu.edu.au</a><a href="https://orcid.org/0009-0004-3213-2216">ORCID</a><a href="cv.html">CV</a></div>
 </div>
 <img class="portrait" src="assets/edward-troccoli.jpg?v=9c42" width="1200" height="675" alt="Edward Troccoli with his road bike overlooking the water">
@@ -29,22 +28,26 @@
 <section id="research"><h2>Research</h2>
 
 <article id="ions" class="row">
-<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M4 31H60" stroke="var(--faint)"/><path d="M11 31C11 4 39 4 39 31"/><path class="accent" d="M25 31C25 58 53 58 53 31"/><g fill="var(--blue)"><circle cx="11" cy="31" r="3"/><circle cx="39" cy="31" r="3"/></g><g class="accent" fill="var(--rust)"><circle cx="25" cy="31" r="3"/><circle cx="53" cy="31" r="3"/></g></svg><span>2026</span></div>
+<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M4 31H60" stroke="var(--faint)"></path><path d="M11 31C11 4 39 4 39 31"></path><path class="accent" d="M25 31C25 58 53 58 53 31"></path><g fill="var(--blue)"><circle cx="11" cy="31" r="3"></circle><circle cx="39" cy="31" r="3"></circle></g><g class="accent" fill="var(--rust)"><circle cx="25" cy="31" r="3"></circle><circle cx="53" cy="31" r="3"></circle></g></svg><span>2026</span></div>
 <div>
-<h3><a href="#ions">Running two quantum gates together</a></h3>
-<p>I compared speed, accuracy and the number of laser pulses needed for two operations, called gates. Running them together helped in some arrangements. The trade-off depended on which ions formed each pair and how I could control them.</p>
-<details><summary aria-label="Method and credits for Running two quantum gates together">Method and credits</summary>
-<p>My model accounted for crosstalk, where an operation on one pair disturbs another. I implemented the optimisation algorithm using ideas developed in the group, supervised by Professor Joseph Hope and Dr Zain Mehdi.</p></details>
+<h3><a href="#ions">Running two quantum logic operations together on a trapped-ion quantum processor</a></h3>
+<p>Trapped ions are one of the most mature platforms for quantum computing, boasting high accuracy of their logic operations and long qubit lifetimes. However, they are not perfect. The time to actually perform a logic operation is slow, such that although the long qubit lifetimes are long, the absolute number of logic operations completed remains small. For utility-scale quantum algorithms, trapped-ion processors will there need to overcome this bottleneck and increase the number of total gates.
+
+My work addresses this directly by asking if trapped-ion logic operations can be parallelised. That is, instead of doing many operations one after another, why not just do them all at the same time? This turns out to be a challenging problem, with a trade off between the resource requirements to physically control the ions and the duration of the parallel gate at the centre of it all.
+
+Check out my thesis for an analysis and evaluation of the parallelisation of fast quantum logic operations!</p>
+<details><summary aria-label="Method and credits for Running two quantum logic operations together on a trapped-ion quantum processor">Method and credits</summary>
+<p>The difficulty of the problem is that one quantum logic operation can "disturb" the other via a process called crosstalk. I therefore had to implement an independently developed optimisation algorithm based off of ideas that my group had developed to provide optimal control over the ions. This work was supervised by Professor Joseph Hope and Dr Zain Mehdi.</p></details>
 </div>
 <div class="refs"><div class="source">
 <a href="documents/parallel-fast-gates-honours-thesis-2026.pdf" data-document="documents/parallel-fast-gates-honours-thesis-2026.pdf" data-title="Parallel Fast Entangling Gates for Trapped Ion Quantum Computing" title="Parallel Fast Entangling Gates for Trapped Ion Quantum Computing">Honours thesis</a>
 <span class="file-info">94 pages · 3.0 MB</span>
-<a class="download" href="documents/parallel-fast-gates-honours-thesis-2026.pdf" download aria-label="Download PDF of Parallel Fast Entangling Gates for Trapped Ion Quantum Computing">Download PDF</a>
+<a class="download" href="documents/parallel-fast-gates-honours-thesis-2026.pdf" download="" aria-label="Download PDF of Parallel Fast Entangling Gates for Trapped Ion Quantum Computing">Download PDF</a>
 </div></div>
 </article>
 
 <article id="timing" class="row">
-<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 26H10C16 26 12 7 18 7S20 26 26 26H36C42 26 38 7 44 7S46 26 52 26H61"/><path class="accent" d="M3 50H16C22 50 18 31 24 31S26 50 32 50H42C48 50 44 31 50 31S52 50 58 50H61"/><path stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="2 4" d="M18 32V55M44 32V55"/></svg><span>2025</span></div>
+<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 26H10C16 26 12 7 18 7S20 26 26 26H36C42 26 38 7 44 7S46 26 52 26H61"></path><path class="accent" d="M3 50H16C22 50 18 31 24 31S26 50 32 50H42C48 50 44 31 50 31S52 50 58 50H61"></path><path stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="2 4" d="M18 32V55M44 32V55"></path></svg><span>2025</span></div>
 <div>
 <h3><a href="#timing">When laser pulses arrive early or late</a></h3>
 <p>In simulations, I adjusted the phases of laser pulses to reduce errors caused by small variations in their timing. At best, the error measure for a kick, called infidelity, fell to about one hundredth of the benchmark value.</p>
@@ -54,12 +57,12 @@
 <div class="refs"><div class="source">
 <a href="documents/phase-controlled-robust-kicks-manuscript-2025.pdf" data-document="documents/phase-controlled-robust-kicks-manuscript-2025.pdf" data-title="Designing phase-controlled robust state-dependent kicks for trapped-ion quantum computing" title="Designing phase-controlled robust state-dependent kicks for trapped-ion quantum computing">Research manuscript</a>
 <span class="file-info">11 pages · 0.5 MB</span>
-<a class="download" href="documents/phase-controlled-robust-kicks-manuscript-2025.pdf" download aria-label="Download PDF of Designing phase-controlled robust state-dependent kicks for trapped-ion quantum computing">Download PDF</a>
+<a class="download" href="documents/phase-controlled-robust-kicks-manuscript-2025.pdf" download="" aria-label="Download PDF of Designing phase-controlled robust state-dependent kicks for trapped-ion quantum computing">Download PDF</a>
 </div></div>
 </article>
 
 <article id="turbulence" class="row">
-<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 20C20 20 21 9 36 9C61 9 65 38 46 43C30 48 21 31 31 23C40 16 50 25 44 32Q40 36 37 31M3 29C18 29 21 17 32 16M3 38C13 38 16 32 20 31C20 50 47 60 61 40"/><path class="accent" d="M3 47C15 47 18 57 12 59C6 61 5 54 9 54M25 51Q38 63 59 54"/></svg><span>2025</span></div>
+<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 20C20 20 21 9 36 9C61 9 65 38 46 43C30 48 21 31 31 23C40 16 50 25 44 32Q40 36 37 31M3 29C18 29 21 17 32 16M3 38C13 38 16 32 20 31C20 50 47 60 61 40"></path><path class="accent" d="M3 47C15 47 18 57 12 59C6 61 5 54 9 54M25 51Q38 63 59 54"></path></svg><span>2025</span></div>
 <div>
 <h3><a href="#turbulence">Where turbulent gas heats up</a></h3>
 <p>In our simulations, slow flows dissipated energy in small, swirling regions. Above the speed of sound, heating spread across many scales, including thin shock fronts.</p>
@@ -70,7 +73,7 @@
 </article>
 
 <article id="fluids" class="row">
-<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 16H44L38 10M3 23H26"/><path class="accent" d="M61 51H20L26 57M61 44H40"/><path d="M3 36C13 36 14 24 22 29C30 35 16 40 18 33C21 43 29 33 34 29C44 20 51 34 42 35C37 35 38 30 41 31C41 42 53 28 61 28"/></svg><span>2024</span></div>
+<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M3 16H44L38 10M3 23H26"></path><path class="accent" d="M61 51H20L26 57M61 44H40"></path><path d="M3 36C13 36 14 24 22 29C30 35 16 40 18 33C21 43 29 33 34 29C44 20 51 34 42 35C37 35 38 30 41 31C41 42 53 28 61 28"></path></svg><span>2024</span></div>
 <div>
 <h3><a href="#fluids">Waves between moving fluids</a></h3>
 <p>I modelled the waves that grow where two fluids slide past each other. I used Python to fit the surface tension in my model to laboratory measurements.</p>
@@ -80,12 +83,12 @@
 <div class="refs"><div class="source">
 <a href="documents/kelvin-helmholtz-report-2024.pdf" data-document="documents/kelvin-helmholtz-report-2024.pdf" data-title="On Laterally Confined Kelvin-Helmholtz Instabilities" title="On Laterally Confined Kelvin-Helmholtz Instabilities">Research report</a>
 <span class="file-info">9 pages · 2.5 MB</span>
-<a class="download" href="documents/kelvin-helmholtz-report-2024.pdf" download aria-label="Download PDF of On Laterally Confined Kelvin-Helmholtz Instabilities">Download PDF</a>
+<a class="download" href="documents/kelvin-helmholtz-report-2024.pdf" download="" aria-label="Download PDF of On Laterally Confined Kelvin-Helmholtz Instabilities">Download PDF</a>
 </div></div>
 </article>
 
 <article id="optics" class="row">
-<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M4 23H21V41H4ZM25 28H32V36H25M7 19V15H19V19M50 8V56M55 10V54"/><path class="accent" d="M32 32H61M35 29L48 19M35 35L48 45"/><circle cx="50" cy="32" r="3" fill="var(--rust)" class="accent"/></svg><span>2023–24</span></div>
+<div class="date"><svg class="project-icon" viewBox="0 0 64 64" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" aria-hidden="true"><path d="M4 23H21V41H4ZM25 28H32V36H25M7 19V15H19V19M50 8V56M55 10V54"></path><path class="accent" d="M32 32H61M35 29L48 19M35 35L48 45"></path><circle cx="50" cy="32" r="3" fill="var(--rust)" class="accent"></circle></svg><span>2023–24</span></div>
 <div>
 <h3><a href="#optics">Lasers and optical fibres</a></h3>
 <p>I tested how temperature changes affect the packaging around an optical fibre. In a separate experiment I tuned a laser for work with ultracold helium.</p>
@@ -95,11 +98,11 @@
 <div class="refs"><div class="source">
 <a href="documents/fibre-frequency-reference-presentation.pdf" data-document="documents/fibre-frequency-reference-presentation.pdf" data-title="Fibre Frequency Reference Winter Project" title="Fibre Frequency Reference Winter Project">Fibre presentation</a>
 <span class="file-info">7 slides · 1.4 MB</span>
-<a class="download" href="documents/fibre-frequency-reference-presentation.pdf" download aria-label="Download PDF of Fibre Frequency Reference Winter Project">Download PDF</a>
+<a class="download" href="documents/fibre-frequency-reference-presentation.pdf" download="" aria-label="Download PDF of Fibre Frequency Reference Winter Project">Download PDF</a>
 </div><div class="source">
 <a href="documents/external-cavity-laser-report-2024.pdf" data-document="documents/external-cavity-laser-report-2024.pdf" data-title="Optimisation of a ECL Bragg Laser for Mass Entangled, Ultracold Helium Experiments" title="Optimisation of a ECL Bragg Laser for Mass Entangled, Ultracold Helium Experiments">Laser report</a>
 <span class="file-info">8 pages · 2.5 MB</span>
-<a class="download" href="documents/external-cavity-laser-report-2024.pdf" download aria-label="Download PDF of Optimisation of a ECL Bragg Laser for Mass Entangled, Ultracold Helium Experiments">Download PDF</a>
+<a class="download" href="documents/external-cavity-laser-report-2024.pdf" download="" aria-label="Download PDF of Optimisation of a ECL Bragg Laser for Mass Entangled, Ultracold Helium Experiments">Download PDF</a>
 </div></div>
 </article>
 </section>
@@ -117,5 +120,6 @@
   year    = {2026},
   doi     = {10.1093/mnras/stag461}
 }</pre><div class="dialog-bottom"><button class="solid-button" type="button" id="citation-copy">Copy BibTeX</button><span id="copy-status" role="status" aria-live="polite"></span></div></dialog>
-<dialog id="document-dialog" class="document-dialog" aria-labelledby="document-reader-title" aria-describedby="document-reader-hint"><div class="document-reader-header"><div><h2 id="document-reader-title">Project document</h2></div><button type="button" class="document-close dialog-close" aria-label="Close document reader">Close</button></div><div class="document-reader-toolbar"><span id="document-reader-hint">Browse the pages here, or open the original PDF.</span><a id="document-open-file" class="outline-button" href="#" target="_blank" rel="noopener">Open PDF in a new tab</a><a id="document-save-file" class="outline-button" href="#" download>Download PDF</a></div><div class="pdf-controls" aria-label="Document navigation"><button type="button" id="pdf-prev" class="outline-button" aria-label="Previous page" disabled>Prev</button><label for="pdf-page">Page</label><input type="number" id="pdf-page" min="1" value="1" aria-label="Page number" disabled><span id="pdf-page-count">of —</span><button type="button" id="pdf-next" class="outline-button" aria-label="Next page" disabled>Next</button><div class="pdf-zoom"><button type="button" id="pdf-zoom-out" class="outline-button" aria-label="Zoom out" disabled>−</button><button type="button" id="pdf-fit" class="outline-button" disabled>Fit width</button><button type="button" id="pdf-zoom-in" class="outline-button" aria-label="Zoom in" disabled>+</button></div></div><div id="pdf-viewport" class="pdf-viewport" tabindex="0" aria-label="Document page"><p id="pdf-status" role="status" aria-live="polite">Loading document…</p><canvas id="pdf-canvas" aria-hidden="true" hidden></canvas><div id="pdf-page-text" class="visually-hidden"></div></div><p class="reader-fallback">For text selection, search or printing, open the original PDF in a new tab.</p></dialog>
+<dialog id="document-dialog" class="document-dialog" aria-labelledby="document-reader-title" aria-describedby="document-reader-hint"><div class="document-reader-header"><div><h2 id="document-reader-title">Project document</h2></div><button type="button" class="document-close dialog-close" aria-label="Close document reader">Close</button></div><div class="document-reader-toolbar"><span id="document-reader-hint">Browse the pages here, or open the original PDF.</span><a id="document-open-file" class="outline-button" href="#" target="_blank" rel="noopener">Open PDF in a new tab</a><a id="document-save-file" class="outline-button" href="#" download="">Download PDF</a></div><div class="pdf-controls" aria-label="Document navigation"><button type="button" id="pdf-prev" class="outline-button" aria-label="Previous page" disabled="">Prev</button><label for="pdf-page">Page</label><input type="number" id="pdf-page" min="1" value="1" aria-label="Page number" disabled=""><span id="pdf-page-count">of —</span><button type="button" id="pdf-next" class="outline-button" aria-label="Next page" disabled="">Next</button><div class="pdf-zoom"><button type="button" id="pdf-zoom-out" class="outline-button" aria-label="Zoom out" disabled="">−</button><button type="button" id="pdf-fit" class="outline-button" disabled="">Fit width</button><button type="button" id="pdf-zoom-in" class="outline-button" aria-label="Zoom in" disabled="">+</button></div></div><div id="pdf-viewport" class="pdf-viewport" tabindex="0" aria-label="Document page"><p id="pdf-status" role="status" aria-live="polite">Loading document…</p><canvas id="pdf-canvas" aria-hidden="true" hidden=""></canvas><div id="pdf-page-text" class="visually-hidden"></div></div><p class="reader-fallback">For text selection, search or printing, open the original PDF in a new tab.</p></dialog>
+
 </body></html>
