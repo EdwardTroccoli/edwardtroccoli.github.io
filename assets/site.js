@@ -8,7 +8,7 @@
       themeButton.setAttribute('aria-label', label);
       themeButton.title = label;
     }
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#182124' : '#faf9f6');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#101b2a' : '#ffffff');
   }
   let initialTheme = 'light';
   try { initialTheme = localStorage.getItem('edward-theme') || 'light'; } catch (_) {}
@@ -18,23 +18,6 @@
     applyTheme(next);
     try { localStorage.setItem('edward-theme', next); } catch (_) {}
   });
-
-  const filterButtons = document.querySelectorAll('[data-filter]');
-  const researchRows = document.querySelectorAll('[data-field]');
-  filterButtons.forEach(button => button.addEventListener('click', () => {
-    filterButtons.forEach(item => {
-      const active = item === button;
-      item.classList.toggle('selected', active);
-      item.setAttribute('aria-pressed', String(active));
-    });
-    let shown = 0;
-    researchRows.forEach(row => {
-      row.hidden = button.dataset.filter !== 'all' && row.dataset.field !== button.dataset.filter;
-      if (!row.hidden) shown += 1;
-    });
-    const status = document.querySelector('.filter-status');
-    if (status) status.textContent = `${shown} research project${shown === 1 ? '' : 's'} shown.`;
-  }));
 
   const dialog = document.querySelector('#citation-dialog');
   document.querySelector('#citation-open')?.addEventListener('click', () => dialog.showModal());
@@ -55,25 +38,25 @@
       range.selectNodeContents(document.querySelector('#bibtex'));
       selection.removeAllRanges();
       selection.addRange(range);
-      document.querySelector('#copy-status').textContent = 'Citation selected. Press Ctrl+C or ⌘C to copy.';
+      document.querySelector('#copy-status').textContent = 'Citation selected. Tap Copy in the selection menu, or press Ctrl+C or ⌘C.';
     }
   });
   document.querySelector('#print-cv')?.addEventListener('click', () => window.print());
 
-  const navLinks = document.querySelectorAll('.nav-link');
-  const sections = [...navLinks].map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
-  if (sections.length && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        navLinks.forEach(link => {
-          const active = link.getAttribute('href') === '#' + entry.target.id;
-          link.classList.toggle('active', active);
-          if (active) link.setAttribute('aria-current', 'location');
-          else link.removeAttribute('aria-current');
-        });
-      });
-    }, {rootMargin:'-12% 0px -60% 0px', threshold:0});
-    sections.forEach(section => observer.observe(section));
+  const example = document.querySelector('#example');
+  const switches = document.querySelectorAll('.timing button');
+  switches.forEach((button,index) => button.addEventListener('click', () => {
+    switches.forEach(item => item.setAttribute('aria-pressed',String(item === button)));
+    example.classList.toggle('serial',index === 1);
+    example.querySelector('figcaption').textContent = index
+      ? 'Each arc joins a pair of ions. Pair B starts only after pair A finishes. Timing is illustrative.'
+      : 'Each arc joins a pair of ions. The bars show both pairs operating at the same time.';
+  }));
+  function revealProject() {
+    const project = document.getElementById(location.hash.slice(1));
+    if (project?.matches('#research article')) project.querySelector('details').open = true;
   }
+  window.addEventListener('hashchange',revealProject);
+  revealProject();
+  if (location.hash === '#documents') location.replace('#research');
 })();

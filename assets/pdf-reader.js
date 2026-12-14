@@ -91,7 +91,16 @@ async function openDocument(button) {
     if (id === activeId) showStatus('The preview could not be loaded. Please open or download the original PDF using the links above.');
   }
 }
-document.querySelectorAll('[data-document]').forEach(button => button.addEventListener('click', () => openDocument(button)));
+if (location.protocol !== 'file:' && typeof dialog.showModal === 'function') {
+  document.querySelectorAll('[data-document]').forEach(link => {
+    link.setAttribute('aria-haspopup','dialog');
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      openDocument(link);
+    });
+  });
+}
 document.querySelector('.document-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => {
   const bounds = dialog.getBoundingClientRect();
